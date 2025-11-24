@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Self-Assessment & Growth Tools</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="learningHubBody">
+    <!-- نفس الـ nav للمشروع -->
+   <nav>
+      <a class="logo" href="./homepage.html">DISCIPLINED</a>
+      <a href="./homepage.html">home page</a>
+      <a href="./leariningHub.html">learning hub</a>
+      <a href="./self-Assessment&GrowthTools.html">Self-Assessment & Growth Tools</a>
+      <a href="./workshop&events.html">Workshops & Events</a>
+      <a href="./Contact-us (4).html">contact us</a>
+      <a href="./aboutUs.html">about us</a>
+      <a href="./SuccsesStory.html">Succses stories</a>
+    </nav>
+
+    <!-- عنوان بنفس ستايل introHeader -->
+    <h1 id="introHeader">Self-Assessment & Growth Tools</h1>
+    <hr>
+
+    <!-- صندوق 1: مقدمة الصفحة -->
+    <div class="box">
+        <p id="h"><strong>Evaluate your skills & track your career growth</strong></p>
+        <div>
+            This page allows you to <strong>evaluate your current skills and set professional goals</strong> you want to achieve.
+            These tools help you identify your strengths and the areas you need to improve in order to grow in your career.
+        </div>
+    </div>
+
+    <!-- صندوق 2: نموذج التقييم -->
+    <div class="box">
+        <form method="post">
+           <p id="first">
+               <strong>Let's start with Skill Assessment</strong> <br>
+               Select the skills that you believe you currently possess or perform well:
+           </p>
+
+           <!-- Checkboxes -->
+           <label>
+               <input type="checkbox" name="Skill-Assessment" value="Effective communication">
+               Effective communication
+           </label><br>
+
+           <label>
+               <input type="checkbox" name="Skill-Assessment" value="Teamwork ability">
+               Teamwork ability
+           </label><br>
+
+           <label>
+               <input type="checkbox" name="Skill-Assessment" value="Time management and task organization">
+               Time management and task organization
+           </label><br>
+
+           <label>
+               <input type="checkbox" name="Skill-Assessment" value="Leadership and problem-solving">
+               Leadership and problem-solving
+           </label><br>
+
+           <label>
+               <input type="checkbox" name="Skill-Assessment" value="Creative thinking">
+               Creative thinking
+           </label><br>
+
+           <label>
+               <input type="checkbox" name="Skill-Assessment" value="Basic technical skills">
+               Basic technical skills
+           </label><br><br>
+
+           <!-- Skill level (radio) -->
+           <div class="secound">
+                <strong>Rate your skill level</strong> <br>
+                Evaluate your skill levels by choosing the option that best represents you:
+           </div>
+           <br>
+           <label>
+               <input type="radio" name="skill-level" value="Excellent">
+               Excellent
+           </label><br>
+           <label>
+               <input type="radio" name="skill-level" value="Average">
+               Average
+           </label><br>
+           <label>
+               <input type="radio" name="skill-level" value="Weak" required>
+               Weak
+           </label><br><br>
+
+           <!-- Problem-Solving Slider (number) -->
+           <span id="third">
+               <strong>Problem-Solving Slider</strong> <br>
+               Rate your problem-solving skill on a scale from 1 (weak) to 10 (excellent):
+           </span>
+           <br>
+           <input type="number" min="1" max="10" required>
+           <br><br>
+
+           <!-- Goal setting -->
+           <p class="secound">
+               <strong>Goal setting</strong> <br>
+               Set a professional goal you want to achieve soon. Choose the skill you want to improve
+               and the date by which you plan to achieve this goal:
+               <br><br>
+               <input type="text" placeholder="Write your goal here" required>
+               <input type="button"
+                      onclick="alert('Example: I want to improve my basic programming skills')"
+                      value="Click for Example">
+           </p>
+
+           <!-- Skill to improve -->
+           <p id="fourth">
+               <strong>Skills you want to improve:</strong><br>
+               <select name="skill_to_improve">
+                   <option value="Communication">Communication</option>
+                   <option value="Time management">Time management</option>
+                   <option value="Leadership">Leadership</option>
+                   <option value="Technical skills">Technical skills</option>
+                   <option value="Creativity">Creativity</option>
+               </select>
+           </p>
+
+           <!-- Date -->
+           <p id="fifth">
+               <strong>Choose the date by which you aim to achieve your goal:</strong><br>
+               <input type="date" required>
+           </p>
+
+           <!-- Progress status -->
+           <p id="sexth">
+               <strong>Progress status</strong><br>
+               This section allows you to keep track of how much progress you have made toward your goal:
+               <br>
+               <select name="progress">
+                   <option value="Not started">Not started</option>
+                   <option value="In progress">In progress</option>
+                   <option value="Halfway done">Halfway done</option>
+                   <option value="Almost done">Almost done</option>
+                   <option value="Completed">Completed</option>
+               </select>
+           </p>
+
+           <!-- Progress rating -->
+           <div>
+               <strong>Rate your progress from 0 to 10:</strong><br>
+               <input type="number" min="0" max="10" required>
+           </div>
+
+           <p id="seventh">
+               After completing your assessment and choosing your goals, click the
+               <strong>send all</strong> button to save your answers.
+           </p>
+
+           <br>
+           <input type="submit" value="send all">
+           <input type="reset" value="clear all">
+        </form>
+    </div>
+
+    <footer>&copy; ASU 2025-2026</footer>
+</body>
+</html>
